@@ -1,5 +1,18 @@
 [
   {
+    "id": "filosofi-teras-7y5f1",
+    "title": "Filosofi Teras",
+    "type": "book",
+    "status": "completed",
+    "year": 2020,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798640065/elitis-area/covers/xlrt7ges7dspwdkszdhr.webp",
+    "synopsis": "Dichotomy of Control!",
+    "rating": 9.6,
+    "review": "Wajib baca sekali minimal seumur hidup",
+    "createdAt": "2026-12-30T14:17:01.933Z",
+    "updatedAt": "2026-12-30T14:17:01.933Z"
+  },
+  {
     "id": "hacksaw-ridge-7qlfg",
     "title": "Hacksaw Ridge",
     "type": "movie",
