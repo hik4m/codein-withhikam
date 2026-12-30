@@ -1,5 +1,18 @@
 [
   {
+    "id": "forrest-gump-440ll",
+    "title": "Forrest Gump",
+    "type": "movie",
+    "status": "completed",
+    "year": 1994,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798633711/elitis-area/covers/jdw7u8py1skxubg0nvk4.webp",
+    "synopsis": "Forrest Gump is a simple man with a low I.Q. but good intentions. He is running through childhood with his best and only friend Jenny. His 'mama' teaches him the ways of life and leaves him to choose his destiny. Forrest joins the army for service in Vietnam, finding new friends called Dan and Bubba, he wins medals, creates a famous shrimp fishing fleet, inspires people to jog, starts a ping-pong craze, creates the smiley, writes bumper stickers and songs, donates to people and meets the president several times. However, this is all irrelevant to Forrest who can only think of his childhood sweetheart Jenny Curran, who has messed up her life. Although in the end all he wants to prove is that anyone can love anyone.",
+    "rating": 9.8,
+    "review": "Hidup itu seperti sekotak coklat... keren njing nih film, okelah",
+    "createdAt": "2026-12-30T12:29:37.161Z",
+    "updatedAt": "2026-12-30T12:29:37.161Z"
+  },
+  {
     "id": "inglorious-basterds-3zwro",
     "title": "Inglorious Basterds",
     "type": "movie",
