@@ -1,5 +1,18 @@
 [
   {
+    "id": "everything-will-be-fine-dze3l",
+    "title": "Everything Will Be Fine",
+    "type": "movie",
+    "status": "completed",
+    "year": 2026,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798650304/elitis-area/covers/rjsklhj2zybftkfc9bqc.webp",
+    "synopsis": "After their mother Mentari passes away, a group of estranged siblings must move in with their older brother Langit, forcing them to confront their personal struggles and heal old wounds to rediscover the true meaning of family.",
+    "rating": 5.4,
+    "review": "Penulisan karakternya kurang konsisten, konflik nya semuanya dateng tapi problem solving nya lambat, but oke sih untuk ditonton... not bad",
+    "createdAt": "2026-12-30T17:05:57.537Z",
+    "updatedAt": "2026-12-30T17:05:57.537Z"
+  },
+  {
     "id": "yang-lain-boleh-hilang-asal-kau-jangan-dxhn7",
     "title": "Yang Lain Boleh Hilang Asal Kau Jangan",
     "type": "movie",
