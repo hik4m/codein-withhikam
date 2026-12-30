@@ -1,5 +1,18 @@
 [
   {
+    "id": "ghost-in-the-cell-7zam5",
+    "title": "Ghost in the Cell",
+    "type": "movie",
+    "status": "ongoing",
+    "year": 2026,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798640258/elitis-area/covers/ej9coypxipc1x5hrh0ec.webp",
+    "synopsis": "A notorious prison, an invisible force starts killing inmates brutally, compelling enemy gangs and corrupt guards to work together as they try to survive the mounting bloodshed.",
+    "rating": 8.4,
+    "review": "Aura lo merahhh!!",
+    "createdAt": "2026-12-30T14:17:55.325Z",
+    "updatedAt": "2026-12-30T14:17:55.325Z"
+  },
+  {
     "id": "filosofi-teras-7y5f1",
     "title": "Filosofi Teras",
     "type": "book",
