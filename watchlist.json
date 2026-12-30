@@ -1,5 +1,18 @@
 [
   {
+    "id": "na-willa-49286",
+    "title": "Na Willa",
+    "type": "movie",
+    "status": "completed",
+    "year": 2026,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798633957/elitis-area/covers/nfe7a3uappds1grxx3gl.webp",
+    "synopsis": "Na Willa tells the story of Willa, a six-year-old girl who believes that her small world in a quiet alley in Surabaya is the most perfect and magical place. It is a place where songs from the radio feel alive, her favorite little shop is always full of surprises, and every day is an adventure with her friends. But when her best friend has an accident and, one by one, her playmates begin going to school, Willa's world slowly changes and starts to feel emptier. Hoping everything can return to the way it was, Willa decides to follow her friends into kindergarten. School, however, opens the door to a new and unfamiliar world-one filled with rules, boundaries. and the feeling of not being understood. There, Willa gradually learns that growing up means making peace with change, and that magic does not disappear; it simply moves to a different place.",
+    "rating": 9,
+    "review": "Cocok ditonton bersama keluarga, happy vibes parah",
+    "createdAt": "2026-12-30T12:33:32.550Z",
+    "updatedAt": "2026-12-30T12:33:32.550Z"
+  },
+  {
     "id": "forrest-gump-440ll",
     "title": "Forrest Gump",
     "type": "movie",
