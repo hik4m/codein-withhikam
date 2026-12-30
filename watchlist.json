@@ -1,5 +1,18 @@
 [
   {
+    "id": "the-truman-show-e8wdg",
+    "title": "The Truman Show",
+    "type": "movie",
+    "status": "completed",
+    "year": 1998,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798650797/elitis-area/covers/qhmaxrmmcuzdnnd3dmtx.webp",
+    "synopsis": "In a picture-perfect seaside town, an insurance salesman begins to realize that his entire existence may be staged and observed by a vast unseen audience as part of a long-running real-time reality TV show.",
+    "rating": 8.6,
+    "review": "",
+    "createdAt": "2026-12-30T17:13:21.124Z",
+    "updatedAt": "2026-12-30T17:13:21.124Z"
+  },
+  {
     "id": "ipar-adalah-maut-e786c",
     "title": "Ipar Adalah Maut",
     "type": "movie",
