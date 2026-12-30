@@ -1,5 +1,18 @@
 [
   {
+    "id": "inglorious-basterds-3zwro",
+    "title": "Inglorious Basterds",
+    "type": "movie",
+    "status": "completed",
+    "year": 2009,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798633523/elitis-area/covers/cwtocm8pepwakjp6dwqj.webp",
+    "synopsis": "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner's vengeful plans for the same.",
+    "rating": 8,
+    "review": "Basic propagandanya US lah ya, tapi oke untuk ditonton",
+    "createdAt": "2026-12-30T12:26:25.572Z",
+    "updatedAt": "2026-12-30T12:26:25.572Z"
+  },
+  {
     "id": "rudy-habibie-3rij6",
     "title": "Rudy Habibie",
     "type": "movie",
