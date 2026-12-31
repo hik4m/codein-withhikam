@@ -1,5 +1,18 @@
 [
   {
+    "id": "agak-laen-3hvy4",
+    "title": "Agak Laen",
+    "type": "movie",
+    "status": "completed",
+    "year": 2024,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798693191/elitis-area/covers/csy8lqxo7kkjfp1khdy8.webp",
+    "synopsis": "Four friends working at a night market haunted house accidentally frighten an elderly man to death and hide his body inside the attraction, only to discover that the grisly secret makes the ride more popular than ever.",
+    "rating": 7.6,
+    "review": "Ambil comedy nya aja, lucu",
+    "createdAt": "2026-12-31T05:00:10.875Z",
+    "updatedAt": "2026-12-31T05:00:10.875Z"
+  },
+  {
     "id": "atomic-habits-3gdkt",
     "title": "Atomic Habits",
     "type": "book",
