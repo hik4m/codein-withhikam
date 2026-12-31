@@ -1,5 +1,18 @@
 [
   {
+    "id": "ancika-4lslu",
+    "title": "Ancika",
+    "type": "movie",
+    "status": "completed",
+    "year": 2024,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798695058/elitis-area/covers/q41zcpw2yv31ysir8apq.webp",
+    "synopsis": "When the former leader of a motorcycle crew tries to win the heart of an unconventional student, his romantic pursuit quickly turns into a bumpy ride.",
+    "rating": 9.4,
+    "review": "",
+    "createdAt": "2026-12-31T05:31:12.786Z",
+    "updatedAt": "2026-12-31T05:31:12.786Z"
+  },
+  {
     "id": "dilan-1991-4l2m0",
     "title": "Dilan 1991",
     "type": "movie",
