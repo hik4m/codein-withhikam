@@ -1,5 +1,18 @@
 [
   {
+    "id": "catch-me-if-you-can-4cq2z",
+    "title": "Catch Me If You Can",
+    "type": "movie",
+    "status": "planned",
+    "year": 2002,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798694641/elitis-area/covers/ikak0ps9zfmgrzoxpeet.webp",
+    "synopsis": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+    "rating": null,
+    "review": "",
+    "createdAt": "2026-12-31T05:24:09.611Z",
+    "updatedAt": "2026-12-31T05:24:09.611Z"
+  },
+  {
     "id": "the-detective-is-already-dead-4879z",
     "title": "The Detective Is Already Dead",
     "type": "anime",
