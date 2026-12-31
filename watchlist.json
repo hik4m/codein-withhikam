@@ -1,5 +1,18 @@
 [
   {
+    "id": "the-godfather-4dd7n",
+    "title": "The Godfather",
+    "type": "movie",
+    "status": "planned",
+    "year": 1972,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798694673/elitis-area/covers/ddpbsjorlhba16wbptwo.webp",
+    "synopsis": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+    "rating": null,
+    "review": "",
+    "createdAt": "2026-12-31T05:24:39.587Z",
+    "updatedAt": "2026-12-31T05:24:39.587Z"
+  },
+  {
     "id": "catch-me-if-you-can-4cq2z",
     "title": "Catch Me If You Can",
     "type": "movie",
