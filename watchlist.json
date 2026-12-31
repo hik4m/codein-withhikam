@@ -1,5 +1,18 @@
 [
   {
+    "id": "laut-bercerita-m3q26",
+    "title": "Laut Bercerita",
+    "type": "book",
+    "status": "ongoing",
+    "year": 2017,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798724442/elitis-area/covers/tfobsyjzw8mgfcwnhits.webp",
+    "synopsis": "None",
+    "rating": 9.4,
+    "review": "",
+    "createdAt": "2026-12-31T13:41:02.763Z",
+    "updatedAt": "2026-12-31T13:41:02.763Z"
+  },
+  {
     "id": "five-friends-2-mount-klawih-9lsld",
     "title": "Five Friends 2: Mount Klawih",
     "type": "movie",
