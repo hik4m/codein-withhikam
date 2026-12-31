@@ -1,5 +1,18 @@
 [
   {
+    "id": "five-friends-2-mount-klawih-9lsld",
+    "title": "Five Friends 2: Mount Klawih",
+    "type": "movie",
+    "status": "completed",
+    "year": 2026,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798703458/elitis-area/covers/axasmtveia0h7j7jxsaj.webp",
+    "synopsis": "Three years after climbing Mount Madyopuro, Andrew and his friends reunite when an occult ritual threatens his family and draws them to Mount Klawih.",
+    "rating": 8.4,
+    "review": "",
+    "createdAt": "2026-12-31T07:51:10.849Z",
+    "updatedAt": "2026-12-31T07:51:10.849Z"
+  },
+  {
     "id": "five-friends-9l46a",
     "title": "Five Friends",
     "type": "movie",
