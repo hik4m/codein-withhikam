@@ -1,5 +1,18 @@
 [
   {
+    "id": "philosophy-of-the-porch-3kson",
+    "title": "Philosophy of the Porch",
+    "type": "movie",
+    "status": "completed",
+    "year": 2026,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798693332/elitis-area/covers/slyrjwe5s7xti1jj8r6c.webp",
+    "synopsis": "A dedicated young woman serving as her family's primary financial provider finds her matrimonial aspirations permanently derailed when she uncovers a debilitating secret: their ancestral home was pawned by her late father to finance her eldest brother's opulent wedding.",
+    "rating": 9.6,
+    "review": "",
+    "createdAt": "2026-12-31T05:02:26.615Z",
+    "updatedAt": "2026-12-31T05:02:26.615Z"
+  },
+  {
     "id": "agak-laen-3hvy4",
     "title": "Agak Laen",
     "type": "movie",
