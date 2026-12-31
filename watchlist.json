@@ -1,5 +1,18 @@
 [
   {
+    "id": "dilan-1990-4kfpj",
+    "title": "Dilan 1990",
+    "type": "movie",
+    "status": "completed",
+    "year": 2018,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798694994/elitis-area/covers/fzezupqo8bhdxosxljdt.webp",
+    "synopsis": "At a Bandung high school, charming and rebellious Dilan vies for the affections of shy new student Milea.",
+    "rating": 8.4,
+    "review": "",
+    "createdAt": "2026-12-31T05:30:09.415Z",
+    "updatedAt": "2026-12-31T05:30:09.415Z"
+  },
+  {
     "id": "5-cm-4ilj3",
     "title": "5 cm",
     "type": "movie",
