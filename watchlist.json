@@ -1,5 +1,18 @@
 [
   {
+    "id": "fight-club-4ertf",
+    "title": "Fight Club",
+    "type": "movie",
+    "status": "planned",
+    "year": 1999,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798694739/elitis-area/covers/mtqjuaayngqqpxfjfuzo.webp",
+    "synopsis": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+    "rating": null,
+    "review": "",
+    "createdAt": "2026-12-31T05:25:45.171Z",
+    "updatedAt": "2026-12-31T05:25:45.171Z"
+  },
+  {
     "id": "the-godfather-4dd7n",
     "title": "The Godfather",
     "type": "movie",
