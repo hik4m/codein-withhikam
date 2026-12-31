@@ -1,5 +1,18 @@
 [
   {
+    "id": "500-days-of-summer-3ytwm",
+    "title": "(500) Days of Summer",
+    "type": "movie",
+    "status": "planned",
+    "year": 2009,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798693992/elitis-area/covers/njxbn17553a8luoojcgd.webp",
+    "synopsis": "Tom, greeting-card writer and hopeless romantic, is caught completely off-guard when his girlfriend, Summer, suddenly dumps him. He reflects on their 500 days together to try to figure out where their love affair went sour, and in doing so, Tom rediscovers his true passions in life.",
+    "rating": null,
+    "review": "",
+    "createdAt": "2026-12-31T05:13:21.382Z",
+    "updatedAt": "2026-12-31T05:13:21.382Z"
+  },
+  {
     "id": "jin-qorin-3xyrx",
     "title": "Jin Qorin",
     "type": "movie",
