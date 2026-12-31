@@ -1,5 +1,18 @@
 [
   {
+    "id": "5-cm-4ilj3",
+    "title": "5 cm",
+    "type": "movie",
+    "status": "completed",
+    "year": 2012,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798694908/elitis-area/covers/eztzfrudjyeycozkzxls.webp",
+    "synopsis": "Five friends embark on a mission to climb the highest peak in Java, overcoming obstacles on the way and discovering the true meaning of friendship.",
+    "rating": 7.5,
+    "review": "",
+    "createdAt": "2026-12-31T05:28:43.647Z",
+    "updatedAt": "2026-12-31T05:28:43.647Z"
+  },
+  {
     "id": "the-shawshank-redemption-4fnh7",
     "title": "The Shawshank Redemption",
     "type": "movie",
