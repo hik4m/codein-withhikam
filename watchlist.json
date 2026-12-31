@@ -1,5 +1,18 @@
 [
   {
+    "id": "atomic-habits-3gdkt",
+    "title": "Atomic Habits",
+    "type": "book",
+    "status": "completed",
+    "year": 2016,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798693137/elitis-area/covers/f3towufdddvk72tkusjt.webp",
+    "synopsis": "No matter your goals, Atomic Habits offers a proven framework for improving every day. James Clear, one of the world's leading experts on habit formation, reveals practical strategies that will teach you exactly how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results.",
+    "rating": 8.5,
+    "review": "Langsung bikin perubahan untuk esok harinya gw jir",
+    "createdAt": "2026-12-31T04:59:00.413Z",
+    "updatedAt": "2026-12-31T04:59:00.413Z"
+  },
+  {
     "id": "the-act-of-killing-3es2b",
     "title": "The Act of Killing",
     "type": "movie",
