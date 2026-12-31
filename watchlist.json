@@ -1,5 +1,18 @@
 [
   {
+    "id": "five-friends-9l46a",
+    "title": "Five Friends",
+    "type": "movie",
+    "status": "completed",
+    "year": 2024,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798703426/elitis-area/covers/zihcmbbqss9ziiqumef2.webp",
+    "synopsis": "In this quirky horror comedy, five hikers explore a mountain, casually heeding superstitious warnings - but later realize that one of them is a ghost.",
+    "rating": 8.7,
+    "review": "",
+    "createdAt": "2026-12-31T07:50:39.201Z",
+    "updatedAt": "2026-12-31T07:50:39.201Z"
+  },
+  {
     "id": "tonikawa-over-the-moon-for-you-season-2-90w4v",
     "title": "TONIKAWA: Over The Moon For You Season 2",
     "type": "anime",
