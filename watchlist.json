@@ -457,7 +457,10 @@
     "rating": 6.2,
     "review": "",
     "createdAt": "2026-12-31T05:12:41.037Z",
-    "updatedAt": "2026-12-31T05:12:41.037Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Horror"
+    ]
   },
   {
     "id": "grand-blue-dreaming-season-3-3vy54",
@@ -470,7 +473,12 @@
     "rating": null,
     "review": "Eps 6",
     "createdAt": "2026-12-31T05:11:06.904Z",
-    "updatedAt": "2026-12-31T05:14:06.198Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Comedy",
+      "Slice of Life",
+      "Sports"
+    ]
   },
   {
     "id": "grand-blue-dreaming-season-2-3tvwj",
@@ -483,7 +491,12 @@
     "rating": 9.6,
     "review": "",
     "createdAt": "2026-12-31T05:09:30.691Z",
-    "updatedAt": "2026-12-31T05:09:30.691Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Comedy",
+      "Slice of Life",
+      "Sports"
+    ]
   },
   {
     "id": "horimiya-3s3c4",
@@ -496,7 +509,12 @@
     "rating": 10,
     "review": "",
     "createdAt": "2026-12-31T05:08:07.012Z",
-    "updatedAt": "2026-12-31T05:08:07.012Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ]
   },
   {
     "id": "death-note-3qfw7",
@@ -509,7 +527,13 @@
     "rating": 9.9,
     "review": "Aku kira kamu kira",
     "createdAt": "2026-12-31T05:06:49.975Z",
-    "updatedAt": "2026-12-31T05:06:49.975Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Mystery",
+      "Psychological",
+      "Supernatural",
+      "Thriller"
+    ]
   },
   {
     "id": "missing-home-3o2jx",
@@ -522,7 +546,12 @@
     "rating": 9,
     "review": "",
     "createdAt": "2026-12-31T05:04:59.373Z",
-    "updatedAt": "2026-12-31T05:04:59.373Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Family"
+    ]
   },
   {
     "id": "haikyu-3mtnw",
@@ -535,7 +564,12 @@
     "rating": 8.6,
     "review": "",
     "createdAt": "2026-12-31T05:04:01.196Z",
-    "updatedAt": "2026-12-31T05:04:01.196Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Sports"
+    ]
   },
   {
     "id": "philosophy-of-the-porch-3kson",
@@ -548,7 +582,10 @@
     "rating": 9.6,
     "review": "",
     "createdAt": "2026-12-31T05:02:26.615Z",
-    "updatedAt": "2026-12-31T05:02:26.615Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Drama"
+    ]
   },
   {
     "id": "agak-laen-3hvy4",
@@ -561,7 +598,11 @@
     "rating": 7.6,
     "review": "Ambil comedy nya aja, lucu",
     "createdAt": "2026-12-31T05:00:10.875Z",
-    "updatedAt": "2026-12-31T05:00:10.875Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ]
   },
   {
     "id": "atomic-habits-3gdkt",
@@ -574,8 +615,14 @@
     "rating": 8.5,
     "review": "Langsung bikin perubahan untuk esok harinya gw jir",
     "createdAt": "2026-12-31T04:59:00.413Z",
-    "updatedAt": "2027-01-02T16:16:45.310Z",
-    "allTimeRank": 3
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "allTimeRank": 3,
+    "genres": [
+      "Habit",
+      "Habit breaking",
+      "Behavior modification",
+      "Business"
+    ]
   },
   {
     "id": "the-act-of-killing-3es2b",
@@ -588,7 +635,11 @@
     "rating": 4.6,
     "review": "Propaganda semua, tai lah",
     "createdAt": "2026-12-31T04:57:45.875Z",
-    "updatedAt": "2026-12-31T04:57:45.875Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Documentary",
+      "History"
+    ]
   },
   {
     "id": "treachery-of-g30s-pki-3dznj",
@@ -601,7 +652,14 @@
     "rating": 3.4,
     "review": "WKWKWKWKWKKWKW",
     "createdAt": "2026-12-31T04:57:09.054Z",
-    "updatedAt": "2026-12-31T04:57:09.054Z"
+    "updatedAt": "2027-01-02T16:18:16.530Z",
+    "genres": [
+      "Drama",
+      "History",
+      "War",
+      "Thriller",
+      "Horror"
+    ]
   },
   {
     "id": "attack-on-titan-season-2-edyam",
