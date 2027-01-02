@@ -1,5 +1,21 @@
 [
   {
+    "id": "hujan-mti6l",
+    "title": "Hujan",
+    "type": "book",
+    "status": "completed",
+    "year": 2018,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798907033/elitis-area/covers/qreibbs8npnvhxjk6nfx.webp",
+    "synopsis": "Tentang persahabatan\nTentang cinta\nTentang perpisahan\nTentang melupakan\nTentang hujan",
+    "rating": 9.3,
+    "review": "",
+    "genres": [],
+    "topRank": null,
+    "allTimeRank": null,
+    "createdAt": "2027-01-02T16:24:24.141Z",
+    "updatedAt": "2027-01-02T16:24:24.141Z"
+  },
+  {
     "id": "forget-me-not-uk7dk",
     "title": "Forget Me Not",
     "type": "movie",
