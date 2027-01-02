@@ -243,7 +243,11 @@
     "rating": 9,
     "review": "",
     "createdAt": "2026-12-31T05:30:39.096Z",
-    "updatedAt": "2026-12-31T05:30:39.096Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "dilan-1990-4kfpj",
@@ -256,7 +260,11 @@
     "rating": 8.4,
     "review": "",
     "createdAt": "2026-12-31T05:30:09.415Z",
-    "updatedAt": "2026-12-31T05:30:09.415Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "5-cm-4ilj3",
@@ -269,7 +277,12 @@
     "rating": 7.5,
     "review": "",
     "createdAt": "2026-12-31T05:28:43.647Z",
-    "updatedAt": "2026-12-31T05:28:43.647Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Romance",
+      "Drama",
+      "Adventure"
+    ]
   },
   {
     "id": "the-shawshank-redemption-4fnh7",
@@ -282,7 +295,11 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-31T05:26:26.203Z",
-    "updatedAt": "2026-12-31T05:26:26.203Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Drama",
+      "Crime"
+    ]
   },
   {
     "id": "fight-club-4ertf",
@@ -295,7 +312,11 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-31T05:25:45.171Z",
-    "updatedAt": "2026-12-31T05:25:45.171Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ]
   },
   {
     "id": "the-godfather-4dd7n",
@@ -308,7 +329,11 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-31T05:24:39.587Z",
-    "updatedAt": "2026-12-31T05:24:39.587Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Drama",
+      "Crime"
+    ]
   },
   {
     "id": "catch-me-if-you-can-4cq2z",
@@ -321,7 +346,11 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-31T05:24:09.611Z",
-    "updatedAt": "2026-12-31T05:24:09.611Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Drama",
+      "Crime"
+    ]
   },
   {
     "id": "the-detective-is-already-dead-4879z",
@@ -334,7 +363,14 @@
     "rating": 9.5,
     "review": "",
     "createdAt": "2026-12-31T05:20:38.615Z",
-    "updatedAt": "2026-12-31T05:20:38.615Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Mystery",
+      "Romance",
+      "Supernatural"
+    ]
   },
   {
     "id": "wandering-witch-the-journey-of-elaina-479ze",
@@ -347,7 +383,12 @@
     "rating": 9.4,
     "review": "",
     "createdAt": "2026-12-31T05:19:55.466Z",
-    "updatedAt": "2026-12-31T05:19:55.466Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Slice of Life"
+    ]
   },
   {
     "id": "charlotte-42wpx",
@@ -360,7 +401,14 @@
     "rating": 9.4,
     "review": "",
     "createdAt": "2026-12-31T05:16:31.653Z",
-    "updatedAt": "2026-12-31T05:16:31.653Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "Sci-Fi",
+      "Supernatural"
+    ]
   },
   {
     "id": "the-misfit-of-demon-king-academy-history-s-stron-41whx",
@@ -373,7 +421,12 @@
     "rating": 8.4,
     "review": "",
     "createdAt": "2026-12-31T05:15:44.709Z",
-    "updatedAt": "2026-12-31T05:15:44.709Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ]
   },
   {
     "id": "500-days-of-summer-3ytwm",
@@ -386,7 +439,12 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-31T05:13:21.382Z",
-    "updatedAt": "2026-12-31T05:13:21.382Z"
+    "updatedAt": "2027-01-02T16:18:13.977Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "jin-qorin-3xyrx",
