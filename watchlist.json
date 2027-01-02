@@ -672,7 +672,13 @@
     "rating": 10,
     "review": "",
     "createdAt": "2026-12-30T17:17:16.894Z",
-    "updatedAt": "2026-12-30T17:17:16.894Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ]
   },
   {
     "id": "attack-on-titan-ed5j1",
@@ -685,8 +691,14 @@
     "rating": 10,
     "review": "ABSOLUTE CINEMA NJIR",
     "createdAt": "2026-12-30T17:16:39.613Z",
-    "updatedAt": "2027-01-02T16:16:45.310Z",
-    "allTimeRank": 2
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "allTimeRank": 2,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ]
   },
   {
     "id": "the-siege-at-thorn-high-ebt94",
@@ -699,7 +711,12 @@
     "rating": 9,
     "review": "",
     "createdAt": "2026-12-30T17:15:37.048Z",
-    "updatedAt": "2026-12-30T17:15:37.048Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ]
   },
   {
     "id": "sore-a-wife-from-the-future-eazmk",
@@ -712,7 +729,12 @@
     "rating": 10,
     "review": "Absolute Cinema",
     "createdAt": "2026-12-30T17:14:58.652Z",
-    "updatedAt": "2026-12-30T17:14:58.652Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Fantasy",
+      "Romance",
+      "Drama"
+    ]
   },
   {
     "id": "a-silent-voice-e9x98",
@@ -725,7 +747,12 @@
     "rating": 9.4,
     "review": "",
     "createdAt": "2026-12-30T17:14:08.924Z",
-    "updatedAt": "2026-12-30T17:14:08.924Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Slice of Life"
+    ]
   },
   {
     "id": "the-truman-show-e8wdg",
@@ -738,7 +765,11 @@
     "rating": 8.6,
     "review": "",
     "createdAt": "2026-12-30T17:13:21.124Z",
-    "updatedAt": "2026-12-30T17:13:21.124Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ]
   },
   {
     "id": "ipar-adalah-maut-e786c",
@@ -751,7 +782,10 @@
     "rating": 7.1,
     "review": "",
     "createdAt": "2026-12-30T17:12:03.108Z",
-    "updatedAt": "2026-12-30T17:12:03.108Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Drama"
+    ]
   },
   {
     "id": "andai-waktu-bisa-diulang-kembali-e6l0k",
@@ -764,7 +798,11 @@
     "rating": 6.7,
     "review": "",
     "createdAt": "2026-12-30T17:11:33.092Z",
-    "updatedAt": "2026-12-30T17:11:33.092Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "the-last-flight-e5lhx",
@@ -777,7 +815,11 @@
     "rating": 6.3,
     "review": "film gajelas",
     "createdAt": "2026-12-30T17:10:47.061Z",
-    "updatedAt": "2026-12-30T17:10:47.061Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "jumbo-e4gjj",
@@ -790,7 +832,14 @@
     "rating": 7.4,
     "review": "Bukan untuk tontonan dewasa",
     "createdAt": "2026-12-30T17:09:53.983Z",
-    "updatedAt": "2026-12-30T17:09:53.983Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama",
+      "Family",
+      "Fantasy"
+    ]
   },
   {
     "id": "everything-will-be-fine-dze3l",
@@ -803,7 +852,11 @@
     "rating": 5.4,
     "review": "Penulisan karakternya kurang konsisten, konflik nya semuanya dateng tapi problem solving nya lambat, but oke sih untuk ditonton... not bad",
     "createdAt": "2026-12-30T17:05:57.537Z",
-    "updatedAt": "2026-12-30T17:05:57.537Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ]
   },
   {
     "id": "yang-lain-boleh-hilang-asal-kau-jangan-dxhn7",
@@ -816,7 +869,10 @@
     "rating": 9.4,
     "review": "ANJIR NANGIS BANGET GW LIAT INI",
     "createdAt": "2026-12-30T17:04:28.819Z",
-    "updatedAt": "2026-12-30T17:04:28.819Z"
+    "updatedAt": "2027-01-02T16:18:18.147Z",
+    "genres": [
+      "Drama"
+    ]
   },
   {
     "id": "check-the-store-next-door-2-dvv3l",
