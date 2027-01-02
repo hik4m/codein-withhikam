@@ -1,5 +1,23 @@
 [
   {
+    "id": "joshua-oh-joshua-n3xzc",
+    "title": "Joshua oh Joshua",
+    "type": "movie",
+    "status": "completed",
+    "year": 2000,
+    "cover": "https://res.cloudinary.com/ryna8fyk/image/upload/v1798907531/elitis-area/covers/fuexlkxrna2qjqo3kvti.webp",
+    "synopsis": "It's an Indonesian drama musical about young boy named Jojo and Jejen are two homeless kids who must look for money after school. They go to shopping centers to busk and help people to bring their shopping. Jejen has a nice mother, whereas Jojo's stepmother is evil even though he's the smartest kid in school",
+    "rating": 9.4,
+    "review": "film masa kecil",
+    "genres": [
+      "Drama"
+    ],
+    "topRank": null,
+    "allTimeRank": null,
+    "createdAt": "2027-01-02T16:32:31.176Z",
+    "updatedAt": "2027-01-02T16:32:31.176Z"
+  },
+  {
     "id": "hujan-mti6l",
     "title": "Hujan",
     "type": "book",
