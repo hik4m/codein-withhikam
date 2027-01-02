@@ -1307,7 +1307,12 @@
     "rating": 9.8,
     "review": "Hidup itu seperti sekotak coklat... keren njing nih film, okelah",
     "createdAt": "2026-12-30T12:29:37.161Z",
-    "updatedAt": "2026-12-30T12:29:37.161Z"
+    "updatedAt": "2027-01-02T16:18:23.855Z",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "inglorious-basterds-3zwro",
@@ -1320,7 +1325,12 @@
     "rating": 8,
     "review": "Basic propagandanya US lah ya, tapi oke untuk ditonton",
     "createdAt": "2026-12-30T12:26:25.572Z",
-    "updatedAt": "2026-12-30T12:26:25.572Z"
+    "updatedAt": "2027-01-02T16:18:23.855Z",
+    "genres": [
+      "Drama",
+      "Thriller",
+      "War"
+    ]
   },
   {
     "id": "rudy-habibie-3rij6",
@@ -1333,7 +1343,12 @@
     "rating": 9.5,
     "review": "Absolute Cinema",
     "createdAt": "2026-12-30T12:19:53.874Z",
-    "updatedAt": "2027-01-02T16:16:45.310Z",
-    "allTimeRank": 4
+    "updatedAt": "2027-01-02T16:18:23.855Z",
+    "allTimeRank": 4,
+    "genres": [
+      "Romance",
+      "Drama",
+      "History"
+    ]
   }
 ]
