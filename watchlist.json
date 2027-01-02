@@ -459,7 +459,8 @@
     "rating": 8.5,
     "review": "Langsung bikin perubahan untuk esok harinya gw jir",
     "createdAt": "2026-12-31T04:59:00.413Z",
-    "updatedAt": "2026-12-31T04:59:00.413Z"
+    "updatedAt": "2027-01-02T16:16:45.310Z",
+    "allTimeRank": 3
   },
   {
     "id": "the-act-of-killing-3es2b",
@@ -511,7 +512,8 @@
     "rating": 10,
     "review": "ABSOLUTE CINEMA NJIR",
     "createdAt": "2026-12-30T17:16:39.613Z",
-    "updatedAt": "2026-12-30T17:16:39.613Z"
+    "updatedAt": "2027-01-02T16:16:45.310Z",
+    "allTimeRank": 2
   },
   {
     "id": "the-siege-at-thorn-high-ebt94",
@@ -719,7 +721,8 @@
     "rating": 10,
     "review": "My favorite sepanjang masa anime",
     "createdAt": "2026-12-30T16:49:49.190Z",
-    "updatedAt": "2026-12-30T16:49:49.190Z"
+    "updatedAt": "2027-01-02T16:16:45.310Z",
+    "allTimeRank": 1
   },
   {
     "id": "naruto-de1j8",
@@ -888,7 +891,8 @@
     "rating": 9.8,
     "review": "Gw adalah profesor.. ini keren parah sih series nya, mantep dah ga nyesel nonton nya",
     "createdAt": "2026-12-30T14:05:11.314Z",
-    "updatedAt": "2026-12-30T14:05:20.371Z"
+    "updatedAt": "2027-01-02T16:16:45.310Z",
+    "allTimeRank": 5
   },
   {
     "id": "a-brother-and-7-siblings-7bcqv",
@@ -992,6 +996,7 @@
     "rating": 9.5,
     "review": "Absolute Cinema",
     "createdAt": "2026-12-30T12:19:53.874Z",
-    "updatedAt": "2026-12-30T12:19:53.874Z"
+    "updatedAt": "2027-01-02T16:16:45.310Z",
+    "allTimeRank": 4
   }
 ]
