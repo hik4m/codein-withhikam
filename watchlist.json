@@ -30,7 +30,11 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-31T13:42:04.444Z",
-    "updatedAt": "2026-12-31T13:42:04.444Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ]
   },
   {
     "id": "laut-bercerita-m3q26",
@@ -56,7 +60,13 @@
     "rating": 8.4,
     "review": "",
     "createdAt": "2026-12-31T07:51:10.849Z",
-    "updatedAt": "2026-12-31T07:51:10.849Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ]
   },
   {
     "id": "five-friends-9l46a",
@@ -69,7 +79,12 @@
     "rating": 8.7,
     "review": "",
     "createdAt": "2026-12-31T07:50:39.201Z",
-    "updatedAt": "2026-12-31T07:50:39.201Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Horror"
+    ]
   },
   {
     "id": "tonikawa-over-the-moon-for-you-season-2-90w4v",
@@ -82,7 +97,12 @@
     "rating": 9.2,
     "review": "",
     "createdAt": "2026-12-31T07:34:55.663Z",
-    "updatedAt": "2026-12-31T07:34:55.663Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ]
   },
   {
     "id": "tonikawa-over-the-moon-for-you-90a7g",
@@ -95,7 +115,12 @@
     "rating": 9,
     "review": "",
     "createdAt": "2026-12-31T07:34:27.244Z",
-    "updatedAt": "2026-12-31T07:34:27.244Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ]
   },
   {
     "id": "bleach-thousand-year-blood-war-the-calamity-8yzxv",
@@ -108,7 +133,12 @@
     "rating": 10,
     "review": "",
     "createdAt": "2026-12-31T07:33:27.283Z",
-    "updatedAt": "2026-12-31T07:33:27.283Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ]
   },
   {
     "id": "bleach-thousand-year-blood-war-the-conflict-8y83a",
@@ -121,7 +151,12 @@
     "rating": 9.7,
     "review": "",
     "createdAt": "2026-12-31T07:32:51.190Z",
-    "updatedAt": "2026-12-31T07:32:51.190Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ]
   },
   {
     "id": "bleach-thousand-year-blood-war-the-separation-8xkgb",
@@ -134,7 +169,12 @@
     "rating": 9.6,
     "review": "",
     "createdAt": "2026-12-31T07:32:20.554Z",
-    "updatedAt": "2026-12-31T07:32:20.554Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ]
   },
   {
     "id": "seirei-gensouki-spirit-chronicles-4o36m",
@@ -147,7 +187,13 @@
     "rating": 8.4,
     "review": "",
     "createdAt": "2026-12-31T05:32:59.806Z",
-    "updatedAt": "2026-12-31T05:32:59.806Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ]
   },
   {
     "id": "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out--4n8cy",
@@ -160,7 +206,14 @@
     "rating": 8.3,
     "review": "",
     "createdAt": "2026-12-31T05:32:19.858Z",
-    "updatedAt": "2026-12-31T05:32:19.858Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Slice of Life"
+    ]
   },
   {
     "id": "ancika-4lslu",
@@ -173,7 +226,11 @@
     "rating": 9.4,
     "review": "",
     "createdAt": "2026-12-31T05:31:12.786Z",
-    "updatedAt": "2026-12-31T05:31:12.786Z"
+    "updatedAt": "2027-01-02T16:18:12.330Z",
+    "genres": [
+      "Drama",
+      "Romance"
+    ]
   },
   {
     "id": "dilan-1991-4l2m0",
