@@ -1124,7 +1124,11 @@
     "rating": 9,
     "review": "",
     "createdAt": "2026-12-30T14:29:39.107Z",
-    "updatedAt": "2026-12-30T14:29:39.107Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Drama",
+      "Psychological"
+    ]
   },
   {
     "id": "noragami-8c0zl",
@@ -1150,7 +1154,11 @@
     "rating": 8.4,
     "review": "Aura lo merahhh!!",
     "createdAt": "2026-12-30T14:17:55.325Z",
-    "updatedAt": "2026-12-30T14:18:09.624Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Horror",
+      "Comedy"
+    ]
   },
   {
     "id": "filosofi-teras-7y5f1",
@@ -1176,7 +1184,12 @@
     "rating": 9.4,
     "review": "GOD, PLEASE HELP ME GET ONE MORE... btw celananya dipake dong mas kalo latihan militer",
     "createdAt": "2026-12-30T14:11:09.436Z",
-    "updatedAt": "2026-12-30T14:11:09.436Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ]
   },
   {
     "id": "money-heist-7ix3n",
@@ -1189,8 +1202,12 @@
     "rating": 9.8,
     "review": "Gw adalah profesor.. ini keren parah sih series nya, mantep dah ga nyesel nonton nya",
     "createdAt": "2026-12-30T14:05:11.314Z",
-    "updatedAt": "2027-01-02T16:16:45.310Z",
-    "allTimeRank": 5
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "allTimeRank": 5,
+    "genres": [
+      "Crime",
+      "Drama"
+    ]
   },
   {
     "id": "a-brother-and-7-siblings-7bcqv",
@@ -1203,7 +1220,11 @@
     "rating": null,
     "review": "",
     "createdAt": "2026-12-30T13:59:18.343Z",
-    "updatedAt": "2026-12-30T13:59:18.343Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Drama",
+      "Family"
+    ]
   },
   {
     "id": "miracle-in-cell-no-7-79rpz",
@@ -1216,7 +1237,12 @@
     "rating": 9.9,
     "review": "Nangis gw njing",
     "createdAt": "2026-12-30T13:58:04.438Z",
-    "updatedAt": "2026-12-30T13:58:18.088Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Drama",
+      "Comedy",
+      "Family"
+    ]
   },
   {
     "id": "breaking-bad-6you5",
@@ -1229,7 +1255,11 @@
     "rating": 9.9,
     "review": "IM NOT IN DANGER, I AM THE DANGER! kelas kink",
     "createdAt": "2026-12-30T13:49:27.485Z",
-    "updatedAt": "2026-12-30T13:49:27.485Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Drama",
+      "Crime"
+    ]
   },
   {
     "id": "interstellar-4c3l5",
@@ -1242,7 +1272,12 @@
     "rating": 9.5,
     "review": "DONT LET ME GO MURPH!! KERENN CUY!",
     "createdAt": "2026-12-30T12:35:54.281Z",
-    "updatedAt": "2026-12-30T12:35:54.281Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ]
   },
   {
     "id": "na-willa-49286",
@@ -1255,7 +1290,11 @@
     "rating": 9,
     "review": "Cocok ditonton bersama keluarga, happy vibes parah",
     "createdAt": "2026-12-30T12:33:32.550Z",
-    "updatedAt": "2026-12-30T12:33:32.550Z"
+    "updatedAt": "2027-01-02T16:18:22.115Z",
+    "genres": [
+      "Drama",
+      "Family"
+    ]
   },
   {
     "id": "forrest-gump-440ll",
